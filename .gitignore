@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.tmp.*
+
+# IDE
+.idea/
+
+# Local assistant settings
+.claude/settings.local.json
+
+# Environment
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ChromaDB (generated vector data)
+rag/chroma_db/
+
+# Distribution
+dist/
+build/
+*.egg-info/
